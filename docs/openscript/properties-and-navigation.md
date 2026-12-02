@@ -45,8 +45,6 @@ end if
 
 That handler was written here. His reference has its own ask examples; they are not these lines.
 
-This guide does not cover the password form of `ask`. It is a different dialog, documented in his reference, and it is not needed to learn the language.
-
 ## Moving
 
 The navigation commands the 11.5 user guide shows:

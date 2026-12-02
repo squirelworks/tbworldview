@@ -18,7 +18,7 @@ The chapters are folders in [docs/](docs/). Open a folder for that part of the g
 
 ## Under the hood
 
-How the runtime is built, and how book files are laid out on disk, is a separate project: [squirelworks/tbdecompile](https://github.com/squirelworks/tbdecompile).
+[squirelworks/tbdecompile](https://github.com/squirelworks/tbdecompile)
 
 ## Version
 

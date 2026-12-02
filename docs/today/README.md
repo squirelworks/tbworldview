@@ -30,10 +30,6 @@ A native book that was delivered through the browser in the Neuron years needs N
 
 Dedmore's knowledge base describes a Repair Kit that copies objects, pages, backgrounds, and resources into a new book, and it describes the older habit of copying pages by hand into a blank book. Use the knowledge base for the procedure. This page only needs you to know the failure is a known one ("the last save was interrupted" is the sort of message the support notes discuss) and that the remedy is a ToolBook operation, at Author level, in a version that can open the file at all.
 
-## What this guide will not help with
-
-Finding a leaked installer, defeating activation, or recovering a password stored in someone else's book. The knowledge base says activation has no bypass. Password recovery is out of scope here on purpose.
-
 ## Sources
 
 - Wikipedia, "ToolBook". 31 December 2021; 9.0 as the 32-bit release on the version list; Neuron retired at 11. <https://en.wikipedia.org/wiki/ToolBook>

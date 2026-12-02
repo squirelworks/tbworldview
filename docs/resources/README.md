@@ -46,7 +46,3 @@ The English version list on the ToolBook article is attributed there to SumTotal
 ## Published projects
 
 The [gallery](../gallery/) links the papers and the portfolio. They are descriptions of books. They are not the books.
-
-## Under the hood
-
-How the runtime is built is [squirelworks/tbdecompile](https://github.com/squirelworks/tbdecompile). That repository is the internals. This one is the book.
