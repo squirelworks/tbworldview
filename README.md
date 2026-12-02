@@ -1,20 +1,20 @@
 # ToolBook
 
-A short guide to ToolBook for a technical reader who has not used it: what the program is, how a book is put together, and how to open one on a current machine.
+A guide to ToolBook for a technical reader who may never have seen it. The program is a Windows authoring system, shipped from 1990 to 2012, built around a book of pages and a scripting language called OpenScript.
 
-The guide is in [docs/](docs/).
+The chapters are folders in [docs/](docs/). Open a folder for that part of the guide.
 
-## Guide
-
-- [What ToolBook is](docs/what-is-toolbook.md)
-- [Books, pages, and backgrounds](docs/books-pages-backgrounds.md)
-- [Objects](docs/objects.md)
-- [Reader and Author](docs/reader-and-author.md)
-- [OpenScript](docs/openscript.md)
-- [Build a small book](docs/a-small-book.md)
-- [Open a book today](docs/opening-today.md)
-- [Glossary](docs/glossary.md)
-- [Where to go next](docs/where-next.md)
+- [History](docs/history/) — the product, the companies, the people
+- [Design](docs/design/) — the book metaphor, Reader and Author
+- [Objects](docs/objects/) — what you can put on a page
+- [OpenScript](docs/openscript/) — handlers, messages, and worked examples
+- [Example books](docs/examples/) — several small books, built step by step
+- [Ecosystem](docs/ecosystem/) — editions, versions, publishing, add-ons
+- [Comparisons](docs/compare/) — HyperCard, Director, Authorware
+- [Opening a book today](docs/today/) — old books on a current machine
+- [What people built](docs/gallery/) — published descriptions, not screenshots
+- [Glossary](docs/glossary/)
+- [Sources and links](docs/resources/)
 
 ## Under the hood
 
