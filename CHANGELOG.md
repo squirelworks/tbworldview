@@ -10,7 +10,7 @@ The tree is a user-facing guide to ToolBook. After review, the first short draft
 
 Notes from before this guide are not in the tree. Git history still has them, at tag `v1.0.0r5`. This change does not rewrite that history.
 
-Added: the guide under `docs/`, this changelog, `VERSION`, and draft release notes.
+Added: the guide under `docs/`, this changelog, `VERSION`, draft release notes, and `LICENSE` (CC BY 4.0).
 
 Removed from the tree: the previous notes and the generated PDFs.
 

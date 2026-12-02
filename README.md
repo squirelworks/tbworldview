@@ -20,6 +20,10 @@ The chapters are folders in [docs/](docs/). Open a folder for that part of the g
 
 [squirelworks/tbdecompile](https://github.com/squirelworks/tbdecompile)
 
+## License
+
+This guide is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The legal text is in [LICENSE](LICENSE). Attribute it to the squirelworks project. Third-party sources are credited in the docs and keep their own rights.
+
 ## Version
 
 The version string is [VERSION](VERSION). The change history is [CHANGELOG.md](CHANGELOG.md).

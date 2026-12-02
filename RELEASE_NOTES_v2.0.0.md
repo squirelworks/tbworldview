@@ -12,6 +12,10 @@ Tags `v1.0.0` through `v1.0.0r5` are the previous tree. That material is no long
 
 Generated PDFs are not part of this tree.
 
+## License
+
+The guide is CC BY 4.0. The legal text is in `LICENSE`. Attribute it to the squirelworks project. Third-party sources credited in the docs keep their own rights.
+
 ## Sources
 
 History and how-to claims cite published material: contemporary press, SEC filings, the Wikipedia articles on ToolBook and the neighboring authoring tools, SumTotal's version list as reported on Wikipedia, the ToolBook 11.5 user guide, Denny Dedmore's knowledge base and the reference books he hosts, and Microsoft's documentation of 16-bit programs on 64-bit Windows. The guide paraphrases those sources. It does not copy their text or figures. Anything this pass could not check is marked on the page that would have used it.
