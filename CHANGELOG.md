@@ -2,6 +2,10 @@
 
 The current version is the contents of [VERSION](VERSION).
 
+## Unreleased
+
+- People. The 2026-10-12 correspondence account of Denny Dedmore: 24 years at SumTotal as a ToolBook technical writer, support technician, trainer, and programmer, and the address of the Knowledge Base he hosts.
+
 ## 2.0.0
 
 Proposed. Not tagged. The owner confirms the version and cuts the tag.
