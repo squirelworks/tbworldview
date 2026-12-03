@@ -18,6 +18,8 @@ Dedmore's own site is the fullest first-person account this guide uses. He write
 
 He also publishes, as PDFs, an OpenScript and Actions Editor reference he wrote (third edition, August 2005, aimed at ToolBook Instructor 2004) and a ToolBook 8.5 catalog guide (February 2003). This guide uses those books as a map of object types, messages, and properties. It does not reproduce their text, their examples, or their illustrations. The object tour and the OpenScript chapters are written here, and they cite his books where a fact comes from them.
 
+Correspondence recorded on 2026-10-12 says he spent 24 years at SumTotal Systems as a ToolBook technical writer, support technician, trainer, and programmer, created the official ToolBook Knowledge Base, and kept hosting it after the product ended in late 2021, along with an archive of the installers that were shipped, including 8.1 and 11.5. That note gives the preserved base as <https://dennydedmore.com/toolbook/knowledgebase/kb/>. His own pages, cited above, are the public account of the same career. The decompile notes point here for the name and the address.
+
 ## Bill Atkinson, for the comparison
 
 Atkinson did not work on ToolBook. He designed HyperCard at Apple, released in 1987, and he is the person every serious comparison has to name. Wikipedia's HyperCard article is the account used in [HyperCard](../compare/hypercard.md): the stack of cards, HyperTalk (Dan Winkler is named there as the person who began that language), and the idea of programming for people who were not professional programmers. ToolBook's 1990 launch was explicitly in that shadow. Keeping Atkinson in view is how the metaphor makes sense, not a claim that the two products were one project.
@@ -29,4 +31,5 @@ Atkinson did not work on ToolBook. He designed HyperCard at Apple, released in 1
 - Wikipedia, "SumTotal Systems". Oakes, the Docent founders, Eckert's role in the Wikipedia merger narrative. <https://en.wikipedia.org/wiki/SumTotal_Systems>
 - *The Seattle Times*, 20 March 2004. Oakes as president and Eckert as chief executive of the merged company.
 - Denny Dedmore, <https://dennydedmore.com/toolbook/index.html>, and the front matter of the OpenScript reference and catalog PDFs linked there.
+- Correspondence, 2026-10-12. Twenty-four years at SumTotal, the roles named above, and the preserved Knowledge Base at <https://dennydedmore.com/toolbook/knowledgebase/kb/>.
 - Wikipedia, "HyperCard". Atkinson, Winkler, HyperTalk. <https://en.wikipedia.org/wiki/HyperCard>
